@@ -6,3 +6,6 @@
     b. git add .
     c. git add file-changes-name
     d. git commit -m"your message"
+    e. git diff .
+    f. git push
+    
