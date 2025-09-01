@@ -1,0 +1,8 @@
+1. install git on your computer
+2. create a new github account via github.com
+3. create a new repository
+4. git init
+    a. git status
+    b. git add .
+    c. git add file-changes-name
+    d. git commit -m"your message"
